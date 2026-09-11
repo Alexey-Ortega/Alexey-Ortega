@@ -4,7 +4,7 @@
 
 ### 🖥️ Junior Systems Administrator | IT Support | Linux · Windows · Networking · Virtualization
 
-*Building, troubleshooting and securing infrastructure one lab at a time.*
+*Building, troubleshooting, and securing infrastructure one lab at a time.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexei-cuevas-9a39552a7/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://alexeidev.netlify.app/)
@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Systems Engineering student with hands-on experience in **IT Support and Systems Administration**, focused on building a career in **SysAdmin / IT Infrastructure**.
+I'm a Systems Engineering student based in **Guadalajara, Mexico**, with nearly three years of hands-on experience in **IT Support and Systems Administration** across corporate, healthcare and field environments. I'm building my career in **SysAdmin / IT Infrastructure**.
 
 - 🖥️ Experience supporting Windows environments, users, endpoints and peripherals
 - 🐧 Daily Linux practice across Debian, Ubuntu and lab environments
@@ -145,7 +145,7 @@ The goal of the lab is to practice the same areas I want to work with profession
 
 <div align="center">
 
-### 📫 Open to opportunities in IT Support, Systems Administration and IT Infrastructure
+### 📫 Open to opportunities in IT Support, Systems Administration and IT Infrastructure in Mexico
 
 *Security isn't a separate box in my lab. It's part of how I build and maintain systems.*
 
